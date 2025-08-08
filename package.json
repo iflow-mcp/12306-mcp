@@ -1,5 +1,5 @@
 {
-  "name": "12306-mcp",
+  "name": "@iflow-mcp/12306-mcp",
   "version": "0.3.4",
   "main": "build/index.js",
   "scripts": {
